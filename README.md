@@ -37,7 +37,7 @@
 ### Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,html,css,js" />
+<img src="https://skillicons.dev/icons?i=python,cpp,c,html,css,js" />
 </p>
 
 ### AI / Machine Learning
@@ -49,7 +49,7 @@
 ### Development Tools
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=vscode,git,github,docker,linux,streamlit" />
+<img src="https://skillicons.dev/icons?i=vscode,git,github,streamlit" />
 </p>
 
 ---
